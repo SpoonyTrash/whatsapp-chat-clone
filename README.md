@@ -1,13 +1,13 @@
 # Maqueta visual de chat
 
-Interfaz estática de una conversación en modo oscuro, construida con HTML, CSS y JavaScript sin dependencias. Está inspirada en el lenguaje visual general de las aplicaciones de mensajería, con una identidad gráfica original.
+Interfaz estática en modo oscuro, en HTML, CSS y JavaScript sin dependencias.
 
 ## Abrir
 
 Abre `index.html` en un navegador. No se necesita instalar paquetes ni iniciar un servidor.
 
-- `index.html`: estructura y mensajes de ejemplo.
-- `styles.css`: diseño adaptable, fondo, tarjetas e ilustración.
-- `script.js`: posición visual inicial de la conversación.
+- `index.html`: conversación inicialmente vacía y barra de escritura.
+- `styles.css`: diseño adaptable, fondo e iconos.
+- `script.js`: cambia visualmente el icono al introducir texto.
 
-Es una maqueta de solo lectura: no contiene envío de mensajes, autenticación, búsqueda ni conexiones de red.
+El campo permite escribir como demostración; no envía mensajes ni guarda información. Los controles de adjuntar, emoji, micrófono y envío son decorativos.

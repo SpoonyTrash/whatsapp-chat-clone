@@ -1,8 +1,11 @@
-// Mejora visual de la maqueta: abre la conversación por el mensaje más reciente.
-// No envía mensajes, no usa servicios externos y no guarda información.
-document.addEventListener("DOMContentLoaded", () => {
-  const conversation = document.querySelector(".conversation");
-  if (conversation) {
-    conversation.scrollTop = conversation.scrollHeight;
-  }
-});
+// Solo cambia el icono decorativo al escribir. No envía ni almacena mensajes.
+const composer = document.querySelector(".composer");
+const input = document.querySelector(".composer-input");
+
+if (composer && input) {
+  const refreshDraft = () => {
+    composer.classList.toggle("has-draft", input.value.trim().length > 0);
+  };
+  input.addEventListener("input", refreshDraft);
+  refreshDraft();
+}
