@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Maqueta visual de una conversación en modo oscuro.">
+  <title>Canal de novedades · Maqueta de chat</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="chat" aria-label="Vista previa de una conversación">
+    <header class="chat-header">
+      <div class="avatar" aria-hidden="true"><span>N</span></div>
+      <div class="identity">
+        <h1>Novedades</h1>
+        <p>Canal de información</p>
+      </div>
+      <div class="header-icons" aria-hidden="true">
+        <span class="icon-tile"><i class="search-icon"></i></span>
+        <span class="icon-tile"><i class="more-icon"></i></span>
+      </div>
+    </header>
+
+    <section class="conversation" aria-label="Mensajes de ejemplo">
+      <div class="conversation-inner">
+        <article class="message message-small">
+          <div class="message-body">
+            <p>Descubre ideas para organizar tus planes y compartirlos con quien quieras.</p>
+            <time class="timestamp" datetime="2026-12-04T12:45">12:45 p. m.</time>
+          </div>
+          <div class="card-action"><span aria-hidden="true">↗</span> Ver novedades</div>
+        </article>
+
+        <div class="date-divider"><time datetime="2026-12-05">5 de diciembre de 2026</time></div>
+
+        <article class="message feature-message">
+          <div class="message-body">
+            <div class="sender">Novedades</div>
+            <div class="feature-image" role="img" aria-label="Ilustración de un calendario con un evento programado">
+              <div class="art-orbit art-orbit-one"></div>
+              <div class="art-orbit art-orbit-two"></div>
+              <div class="calendar" aria-hidden="true">
+                <div class="calendar-top"><span>DICIEMBRE</span><span>2026</span></div>
+                <div class="calendar-week">
+                  <span>L</span><span>M</span><span>X</span><span>J</span><span>V</span><span>S</span><span>D</span>
+                </div>
+                <div class="calendar-grid">
+                  <span></span><span>1</span><span>2</span><span>3</span><span>4</span><span class="calendar-selected">5</span><span>6</span>
+                  <span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span>
+                </div>
+                <div class="event"><span class="event-dot"></span><div><strong>Plan con amigos</strong><small>Sábado · 18:00</small></div></div>
+              </div>
+              <div class="art-label" aria-hidden="true"><span class="art-plus">＋</span> Un nuevo plan</div>
+            </div>
+            <h2>Organiza tu próximo encuentro</h2>
+            <p>Reúne los detalles de un evento en un mismo lugar: el día, la hora y el plan que quieres compartir.</p>
+            <p>Invita a tus amigos y disfruta el momento.</p>
+            <time class="timestamp" datetime="2026-12-05T21:48">9:48 p. m.</time>
+          </div>
+          <div class="card-action"><span aria-hidden="true">↗</span> Conocer más</div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="chat-footer"><span class="readonly-dot" aria-hidden="true"></span> Canal informativo · Vista de solo lectura</footer>
+  </main>
+</body>
+</html>
