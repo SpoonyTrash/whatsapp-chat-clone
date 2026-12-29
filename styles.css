@@ -72,11 +72,11 @@ body { background: var(--background); color: var(--text); }
   min-height: 58px;
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 5px;
   padding: 7px 9px 7px 12px;
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: 999px;
   box-shadow: 0 3px 12px #0002;
 }
 .composer-tools {
@@ -84,8 +84,6 @@ body { background: var(--background); color: var(--text); }
   align-items: center;
   flex-shrink: 0;
   gap: 2px;
-  padding-right: 10px;
-  border-right: 1px solid var(--line);
 }
 .composer-tool, .composer-trailing {
   width: 36px;
@@ -93,7 +91,7 @@ body { background: var(--background); color: var(--text); }
   flex: 0 0 36px;
   display: grid;
   place-items: center;
-  color: #d1d9dc;
+  color: #fff;
 }
 .composer-input {
   min-width: 0;
@@ -110,18 +108,17 @@ body { background: var(--background); color: var(--text); }
 .composer-input::placeholder { color: var(--muted); opacity: 1; }
 .composer:focus-within { border-color: #578879; box-shadow: 0 0 0 2px #73d8b61a; }
 .composer-trailing {
-  border-radius: 11px;
-  background: #34453f;
-  color: var(--accent);
+  border-radius: 50%;
+  background: transparent;
+  color: #fff;
   position: relative;
 }
 .clip-icon {
-  width: 12px;
+  width: 11px;
   height: 21px;
-  border: 1.7px solid currentColor;
-  border-radius: 8px;
+  border: 1.8px solid currentColor;
+  border-radius: 7px;
   position: relative;
-  transform: rotate(12deg);
 }
 .clip-icon::after {
   content: "";
@@ -139,7 +136,7 @@ body { background: var(--background); color: var(--text); }
   width: 20px;
   height: 20px;
   border: 1.7px solid currentColor;
-  border-radius: 50%;
+  border-radius: 7px 7px 9px 7px;
 }
 .smile-icon::before {
   content: "";
@@ -155,12 +152,12 @@ body { background: var(--background); color: var(--text); }
 .smile-icon::after {
   content: "";
   position: absolute;
-  width: 8px;
-  height: 4px;
-  left: 4px;
-  top: 9px;
-  border-bottom: 1.7px solid currentColor;
-  border-radius: 0 0 6px 6px;
+  width: 7px;
+  height: 6px;
+  right: 0;
+  bottom: 0;
+  background: currentColor;
+  clip-path: polygon(0 0, 100% 0, 0 100%);
 }
 .mic-icon {
   width: 8px;
@@ -200,8 +197,8 @@ body { background: var(--background); color: var(--text); }
   .header-icons { gap: 6px; }
   .icon-tile { width: 32px; height: 32px; border-radius: 10px; }
   .chat-footer { padding: 8px 8px calc(8px + env(safe-area-inset-bottom, 0px)); }
-  .composer { min-height: 54px; padding: 6px; gap: 8px; border-radius: 14px; }
-  .composer-tools { gap: 0; padding-right: 5px; }
+  .composer { min-height: 54px; padding: 6px; gap: 4px; border-radius: 999px; }
+  .composer-tools { gap: 0; }
   .composer-tool, .composer-trailing { width: 32px; height: 34px; flex-basis: 32px; }
   .composer-input { font-size: 16px; }
 }
